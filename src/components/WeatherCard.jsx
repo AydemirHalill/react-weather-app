@@ -1,8 +1,5 @@
 export default function WeatherCard({ data }) {
   if (!data) return null;
-
-  // siteden gelen API verileri
-
   const city = data.name;
   const temp = Math.round(data.main.temp);
   const desc = data.weather[0].description;
@@ -10,7 +7,6 @@ export default function WeatherCard({ data }) {
   const humidity = data.main.humidity;
   const pressure = data.main.pressure;
 
-  // resimler verileri
   const iconCode = data.weather[0].icon;
   const iconUrl = `https://openweathermap.org/img/wn/${iconCode}@2x.png`;
 
